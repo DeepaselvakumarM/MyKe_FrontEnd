@@ -1,49 +1,4 @@
 
-// import { useState } from "react";
-// import axiosClient from "../api/axiosClient";
-// import { useNavigate } from "react-router-dom";
-
-// export default function AddNote() {
-//   const [title, setTitle] = useState("");
-//   const [desc, setDesc] = useState("");
-//   const [reference, setReference] = useState("");
-//   const navigate = useNavigate();
-
-//   const submit = async () => {
-//     await axiosClient.post("/notes/add", {
-//       title,
-//       description: desc,
-//       reference_link: reference
-//     });
-
-//     navigate("/notes");
-//   };
-
-//   return (
-//     <div className="form-container">
-//       <h2>Add Note</h2>
-
-//       <input
-//         placeholder="Title"
-//         onChange={(e) => setTitle(e.target.value)}
-//       />
-
-//       <textarea
-//         placeholder="Description"
-//         onChange={(e) => setDesc(e.target.value)}
-//       />
-
-//       <input
-//         placeholder="Reference Link"
-//         onChange={(e) => setReference(e.target.value)}
-//       />
-
-//       <button onClick={submit}>Save</button>
-//     </div>
-//   );
-// }
-
-
 import { useState } from "react";
 import axiosClient from "../api/axiosClient";
 import { useNavigate } from "react-router-dom";
@@ -181,35 +136,6 @@ export default function AddNote() {
             }}
           />
           
-
-          {/* <TextField
-            label="Reference Link"
-            variant="outlined"
-            value={reference}
-            onChange={(e) => setReference(e.target.value)}
-             InputLabelProps={{
-    style: { marginBottom: "48px" }  // 👈 Add space between label & input
-  }}
-            sx={{
-              "& .MuiOutlinedInput-root": {
-                backgroundColor: "white",
-                borderRadius: 2,
-                "&:hover fieldset": {
-                  borderColor: "#ffffff"
-                },
-                "&.Mui-focused fieldset": {
-                  borderColor: "#ffffff"
-                }
-              },
-              "& .MuiInputLabel-root": {
-                color: "white"
-              },
-              "& .MuiInputLabel-root.Mui-focused": {
-                color: "white"
-              }
-            }}
-              
-          /> */}
 
  <Typography variant="subtitle2" sx={{ color: "white",}}>
     Reference Link

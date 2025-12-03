@@ -1,33 +1,3 @@
-// import { useState, useContext,useEffect } from "react";
-// import axiosClient from "../api/axiosClient";
-
-// export default function Home() {
-//   const [today, setToday] = useState(null);
-
-//   // useEffect(() => {
-//   //   axiosClient.get("/history/today-history").then((res) => {
-//   //     setToday(res.data);
-//   //   });
-//   // }, []);
-
-//   if (!today) return <p>Welcome to our Notes </p>;
-
-//   return (
-//     <div style={{ padding: "20px" }}>
-//       <h1>Today's Special</h1>
-      
-//       <img src={today.image_url} width="300" />
-//       <h2>{today.title}</h2>
-//       <p>{today.description}</p>
-
-//       <a href={today.reference_link} target="_blank">
-//         Learn More
-//       </a>
-//     </div>
-//   );
-// }
-
-
 import { useState, useContext, useEffect } from "react";
 import axiosClient from "../api/axiosClient";
 import {
